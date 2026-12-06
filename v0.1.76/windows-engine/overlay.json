@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "description": "Windows process attribution, scoped rules and network coexistence",
+  "files": {
+    "adapter/platform.go": {
+      "original_sha256": "119935ae0c3b451b5f6499745302e756621869fe8def22e45686a951d6e4d628",
+      "sha256": "a755d83683502f5426360d19dc642010d9c93b001266c084df9e90c55035893c"
+    },
+    "common/process/searcher_windows.go": {
+      "original_sha256": "544fef12a6179d2125d3ccc1034bb5e7b8c457400026190dd78deb3feb3d7698",
+      "sha256": "4b72ba1efe27ac32d63890f422b7f2bc99c5c2733ae9f3581a82480a4d349aa5"
+    },
+    "common/process/webview_windows_test.go": {
+      "original_sha256": null,
+      "sha256": "240a60cf5292fbd6b614000543ee83c07e7ee511a5f22e83325fc5679bef2f9f"
+    },
+    "experimental/clashapi/connections.go": {
+      "original_sha256": "880cf54acddcdfa74812766bd11058891822763cbba1c489e6c9ae217f5f6783",
+      "sha256": "afc7c4cc81b5e1700e5c54992e6806e6648eb241e047bc9527ddf1126ca38f6e"
+    },
+    "route/rule/rule_item_process_path.go": {
+      "original_sha256": "72283bb7e2e5b4b58c20d84d1678193457438d3164c586019819def28164c94b",
+      "sha256": "f29ef1f027fb88250cddb455975aa14ecf06b9362c739fc235b844b1241dccf9"
+    },
+    "route/rule/rule_item_process_path_regex.go": {
+      "original_sha256": "76cde547a7ad4dac3b7931b04f81531ac2ada66160a8c3edeaa5afd2f1a65d7a",
+      "sha256": "8ab488900bb052cc9235e23561d5f501a9c0a102f7d7be029d8d504d1a31b06c"
+    },
+    "option/rule_set.go": {
+      "original_sha256": "85dee2a4957cfe74c38409253569b9dcc5354209992048a2d3c7e865510149c3",
+      "sha256": "cf3fde1ae93c4ddb8d7ad7006a4fbc8c88567d5057cabe467c59a86a41db743b"
+    },
+    "common/srs/binary.go": {
+      "original_sha256": "033b81aa9b204002cd10bb5d6b2b509c7cd3a284de2ddb6f7511ac4e361732d9",
+      "sha256": "2059c99c345e7d6fcaeaa9fa02aa6fafc62af862c51407c79d70055379b5a4c7"
+    },
+    "common/srs/process_scope_windows_test.go": {
+      "original_sha256": null,
+      "sha256": "275bc9cabbe486a71c0e43d77cfa48a3df88c3faed8a404c935291e057883a2f"
+    },
+    "route/rule/process_scope_windows_test.go": {
+      "original_sha256": null,
+      "sha256": "4d93bd794089f65312a63ec0f955e80a206ad82092992284193c4f81d0e337fe"
+    },
+    "route/rule/rule_headless.go": {
+      "original_sha256": "49fec4883f16a0dbe69d57d2c0f65879959e12f5835d545e39bb44df4f72d6d3",
+      "sha256": "eda66c21f18041af55b1da551654ecdc648bbe0e696f86963de779fa5e334c38"
+    },
+    "common/dialer/default.go": {
+      "original_sha256": "69dd2b689d80c2ab1e8793eb19037c91eed91f2399f57b3829e510d49f50586d",
+      "sha256": "7b5e4050ccc1f913056957f15f02cd4f4654eee47797fdbf4ba104a7f37fa207"
+    },
+    "common/dialer/mesh_routes_windows.go": {
+      "original_sha256": null,
+      "sha256": "003c57f9977920f6eccf4ffcf836043f03f6df88f39d5fe43eb12fde1a7394a0"
+    },
+    "option/outbound.go": {
+      "original_sha256": "0458528c47a136782f987a49f4534d0450a4bf80549ddac6ad74f04f91c46b71",
+      "sha256": "90c603275b5d8a42111d5ec047c2b2bf158eb044354172e343c7e1d65d079a7b"
+    },
+    "vendor/github.com/sagernet/sing-tun/monitor_windows.go": {
+      "original_sha256": "1a05e4010fcc23f91e4a35d7bac8ad7fff1b1ab7157654482e0b4dbcc2ee9fe8",
+      "sha256": "795f4250be685f86085751354bd8fde8169b485b376928c35b4d69a9cf3c1253"
+    },
+    "vendor/github.com/sagernet/sing-tun/tun_windows.go": {
+      "original_sha256": "81bfd56bfc2cd583088b89f339946c82207da68d733d5e370abc1dcb9ede2273",
+      "sha256": "7e728ed04b902d55cb6c40a14632fadec696a110a8e0a6b9d05baa2c1f51aeb3"
+    },
+    "vendor/github.com/sagernet/sing-tun/tun_bind_windows.go": {
+      "original_sha256": "d41281b21f12f96be286ae61cb1811196e5f78371bdfbf1896fc266c414a1684",
+      "sha256": "6c44d082d5d7368a1e434879a8aa678ea289e4c18ea237f8eff24f5f8973a1e4"
+    },
+    "vendor/github.com/sagernet/sing-tun/mesh_routes_windows_test.go": {
+      "original_sha256": null,
+      "sha256": "240913099fd998e041c034f72ef10c2d36995692892a0fe6f3dba26fca415846"
+    },
+    "vendor/github.com/sagernet/sing-tun/ping/socket_windows.go": {
+      "original_sha256": "c5829fd6e599cb6e2130cc22176d8c9b1a045209630dea5dcee760347072235b",
+      "sha256": "86ccba13a28e3e42a5286721324216eb9d410b5d670108a40f0a0b4f9200b773"
+    },
+    "protocol/direct/mesh_fallback_windows.go": {
+      "original_sha256": null,
+      "sha256": "78c2ee19bdbb30393bcdff4b815382ab0f7ac01e9c63ba5b676d62daf3cb2135"
+    },
+    "route/route.go": {
+      "original_sha256": "806529541d5afaf6d72e6d8581a435c4aae6eeb618d00fa9f4929f9bdf451d37",
+      "sha256": "7dc74cf63bea3cb32231e5dbe02dc4e40453f0161b5985e09027a9e2e032e863"
+    },
+    "route/mesh_direct_fallback_windows.go": {
+      "original_sha256": null,
+      "sha256": "043f86d78fdf155d838679f82db11ab029eae81c405b8b7655e0a2a981b31dbe"
+    },
+    "route/mesh_direct_fallback_windows_test.go": {
+      "original_sha256": null,
+      "sha256": "c711e7df6a31018299873637a2778fc465c746472c225c86c04ee13f2df03248"
+    }
+  }
+}
