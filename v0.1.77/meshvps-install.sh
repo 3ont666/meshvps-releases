@@ -2606,6 +2606,12 @@ def main():
         lock_fd = os.open(lock_path, os.O_WRONLY | os.O_CREAT | os.O_NOFOLLOW, 0o600)
         with os.fdopen(lock_fd, 'w') as lock:
             fcntl.flock(lock, fcntl.LOCK_EX)
+            if marker.exists():
+                installed = marker.read_text().strip()
+                if not re.fullmatch(r'\d{1,6}\.\d{1,6}\.\d{1,6}', installed):
+                    raise RuntimeError('Invalid installed MeshVPS release')
+                if tuple(map(int, installed.split('.'))) > tuple(map(int, SERVER_RELEASE.split('.'))):
+                    raise RuntimeError('A newer MeshVPS server release is already installed')
             journal = SERVER_ROOT / '.rollback'
             if (journal / 'manifest.json').is_file():
                 with installer['installation_lock'](SERVER_ROOT):
@@ -2613,12 +2619,6 @@ def main():
                         installer['rollback'](journal)
             if already_installed():
                 return
-            if marker.exists():
-                installed = marker.read_text().strip()
-                if not re.fullmatch(r'\d{1,6}\.\d{1,6}\.\d{1,6}', installed):
-                    raise RuntimeError('Invalid installed MeshVPS release')
-                if tuple(map(int, installed.split('.'))) > tuple(map(int, SERVER_RELEASE.split('.'))):
-                    raise RuntimeError('A newer MeshVPS server release is already installed')
             print('Starting MeshVPS services...', flush=True)
             result = installer['install'](stage, installer_source)
             installer['atomic'](marker, SERVER_RELEASE)
