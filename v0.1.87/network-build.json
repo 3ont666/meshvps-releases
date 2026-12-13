@@ -1,0 +1,62 @@
+{
+  "changed_date": "2026-12-13",
+  "changes": [
+    "Pinned security updates in go.mod and go.sum",
+    "Renamed derivative Engine CLI and version output",
+    "Built with CGO disabled and Go 1.27.4",
+    "Includes corresponding package sources and licenses for the six selected Windows/Linux amd64 builds",
+    "Mode-0600 local live user API for VLESS/Hysteria2 without dropping established sessions",
+    "Race-safe user-map swaps and immutable connection identities",
+    "Windows-only loopback authenticated connection diagnostics (with_clash_api); Linux artifacts unchanged",
+    "Windows 0.1.52: scoped WebView2 application-owner attribution; verified ancestry, creation times, user and session; Linux binaries unchanged",
+    "Close only Hysteria2 sessions whose credential was removed by a live user update",
+    "Windows 0.1.70: verified host IPv4 fallback when an excluded direct route has no native IPv6 path",
+    "Close the VLESS flows of revoked users while preserving other devices.",
+    "Graceful stop from the supervising pipe and Windows adapter diagnostics.",
+    "Windows 0.1.79: validate TCP socket owners, prioritize exact UDP owners, scope IPv4 fallback and retain recent route diagnostics.",
+    "2026-12-13 MeshVPS 0.1.87: Rebuilt all network binaries with Go 1.27.5. Updated golang.org/x/net to v0.64.0, golang.org/x/crypto to v0.60.0, and the Engine dependency github.com/go-chi/chi/v5 to v5.5.0."
+  ],
+  "engine": {
+    "archive_sha256": "024382c49feb4798674c6adde511444af1db182d11055e5514b327720ba53983",
+    "commit": "c005f35300ce76427dc285481ec5695f5b179cd2",
+    "repository": "SagerNet/sing-box",
+    "tag": "v1.14.4"
+  },
+  "engine_core_version": "1.14.4+meshvps.0.1.87",
+  "engine_name": "MeshVPS Engine",
+  "engine_tags": [
+    "with_quic",
+    "with_gvisor"
+  ],
+  "engine_windows_core_version": "1.14.4+meshvps.0.1.87",
+  "engine_windows_tags": [
+    "with_quic",
+    "with_gvisor",
+    "with_clash_api"
+  ],
+  "go_version": "go1.27.5",
+  "live_user_api": 1,
+  "source_archive": "network-sources.tar.xz",
+  "source_packages": {
+    "engine": {
+      "bytes": 42776436,
+      "files": 5436
+    },
+    "yggdrasil": {
+      "bytes": 15400734,
+      "files": 1570
+    }
+  },
+  "source_revision": "aa5b3f6b7683ae480328633ab3c5ba2b2425c960",
+  "source_sha256": "28d0c056113afe76172a1cd5d3ed4ca994afa455cbfedb7421d577e1ecc46e2e",
+  "source_url": "https://raw.githubusercontent.com/3ont666/meshvps-releases/aa5b3f6b7683ae480328633ab3c5ba2b2425c960/v0.1.87/network-sources.tar.xz",
+  "version": "0.1.87",
+  "windows_overlay_sha256": "5e66c5383d37632121fbf7cb2f58291a288ca82cee24baa86a65bd4dc3dd92a9",
+  "yggdrasil": {
+    "archive_sha256": "46bc406c1d99ecc7217d7cd1a8d77d8a05d50b1feaf3c1c614be2eec45486e7a",
+    "commit": "2c7f050fc5398ecd8ac5f77e9bb5bd91aa2e9e35",
+    "repository": "yggdrasil-network/yggdrasil-go",
+    "tag": "v0.5.15"
+  },
+  "yggdrasil_meshvps_version": "0.1.87"
+}
